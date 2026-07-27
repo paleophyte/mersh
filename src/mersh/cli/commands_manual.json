@@ -1,0 +1,63 @@
+[
+  {
+    "command": "exit",
+    "function": "exec_quit",
+    "help": "Exit from the program"
+  },
+  {
+    "command": "org",
+    "help": "Enter organization context",
+    "subcommands": [
+      {
+        "command": "%W",
+        "help": "Organization ID",
+        "function": "exec_context_org"
+      }
+    ]
+  },
+  {
+    "command": "device",
+    "help": "Enter device context",
+    "subcommands": [
+      {
+        "command": "%W",
+        "help": "Device serial",
+        "function": "exec_context_device"
+      }
+    ]
+  },
+  {
+    "command": "set",
+    "help": "Set session configuration",
+    "subcommands": [
+      {
+        "command": "api-key",
+        "help": "Dashboard API key",
+        "subcommands": [
+          {"command": "%W", "help": "API key value", "function": "exec_set_api_key"}
+        ]
+      }
+    ]
+  },
+  {
+    "command": "show",
+    "help": "Show information for a given object",
+    "subcommands": [
+      {
+        "command": "context",
+        "help": "Show org/network/serial context",
+        "function": "exec_show_context"
+      },
+      {
+        "command": "config",
+        "help": "Show saved configuration (api-key redacted)",
+        "function": "exec_show_config"
+      }
+    ]
+  },
+  {
+    "command": "save",
+    "help": "Save configuration to ~/.mersh/config.json",
+    "function": "exec_save"
+  }
+]

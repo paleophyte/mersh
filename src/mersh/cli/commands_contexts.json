@@ -1,0 +1,105 @@
+{
+  "root": [],
+  "org": [
+    {
+      "command": "end",
+      "function": "exec_root_context",
+      "help": "Exit to root context"
+    },
+    {
+      "command": "exit",
+      "function": "exec_up_context",
+      "help": "Exit organization context"
+    },
+    {
+      "command": "network",
+      "help": "Enter network context",
+      "subcommands": [
+        {
+          "command": "%W",
+          "help": "Network ID",
+          "function": "exec_context_network"
+        }
+      ]
+    },
+    {
+      "command": "device",
+      "help": "Enter device context",
+      "subcommands": [
+        {
+          "command": "%W",
+          "help": "Device serial",
+          "function": "exec_context_device"
+        }
+      ]
+    },
+    {
+      "command": "show",
+      "help": "Show information for a given object",
+      "subcommands": [
+        {
+          "command": "context",
+          "help": "Show org/network/serial context",
+          "function": "exec_show_context"
+        }
+      ]
+    }
+  ],
+  "network": [
+    {
+      "command": "end",
+      "function": "exec_root_context",
+      "help": "Exit to root context"
+    },
+    {
+      "command": "exit",
+      "function": "exec_up_context",
+      "help": "Exit network context"
+    },
+    {
+      "command": "device",
+      "help": "Enter device context",
+      "subcommands": [
+        {
+          "command": "%W",
+          "help": "Device serial",
+          "function": "exec_context_device"
+        }
+      ]
+    },
+    {
+      "command": "show",
+      "help": "Show information for a given object",
+      "subcommands": [
+        {
+          "command": "context",
+          "help": "Show org/network/serial context",
+          "function": "exec_show_context"
+        }
+      ]
+    }
+  ],
+  "device": [
+    {
+      "command": "end",
+      "function": "exec_root_context",
+      "help": "Exit to root context"
+    },
+    {
+      "command": "exit",
+      "function": "exec_up_context",
+      "help": "Exit device context"
+    },
+    {
+      "command": "show",
+      "help": "Show information for a given object",
+      "subcommands": [
+        {
+          "command": "context",
+          "help": "Show org/network/serial context",
+          "function": "exec_show_context"
+        }
+      ]
+    }
+  ]
+}
